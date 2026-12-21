@@ -1,9 +1,20 @@
+# Виконувані файли
+*.exe
+*.out
+*.app
+
+# Проміжні об'єктні файли
+*.o
+*.obj
 *.i
 *.s
-*.o
-*.exe
 
-# Lab 08 build files
+# Папки середовищ розробки
+.vscode/
+.idea/
+# Build directories
 build/
-lab08/database.bin
+
+# Lab databases
 lab07/database.bin
+lab08/database.bin
