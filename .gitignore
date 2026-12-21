@@ -2,3 +2,8 @@
 *.s
 *.o
 *.exe
+
+# Lab 08 build files
+build/
+lab08/database.bin
+lab07/database.bin
